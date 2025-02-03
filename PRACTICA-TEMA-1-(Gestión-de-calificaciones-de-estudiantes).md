@@ -219,6 +219,10 @@ Nos damos cuenta que sea cual sea la acción sobre el menu, el sistema termina, 
 <br>
 <img width="97" alt="image" src="https://github.com/user-attachments/assets/eb62ea17-09c9-49b4-bce9-99f08ea2397a" />
 <br>
+<img width="97" alt="image" src="https://github.com/user-attachments/assets/eadf44cf-a4c9-4bfc-b44a-ffcbe45abdb3" />
+<br>
+<img width="97" alt="image" src="https://github.com/user-attachments/assets/eb62ea17-09c9-49b4-bce9-99f08ea2397a" />
+<br>
 ¿Que estructura de control podemos usar?
 
 ¿Les suena, estructura de control iterativa?
@@ -385,20 +389,32 @@ Pero antes.
 <br>
 <img width="97" alt="image" src="https://github.com/user-attachments/assets/eb62ea17-09c9-49b4-bce9-99f08ea2397a" />
 <br>
-
-
-
+<img width="97" alt="image" src="https://github.com/user-attachments/assets/eadf44cf-a4c9-4bfc-b44a-ffcbe45abdb3" />
+<br>
+<img width="97" alt="image" src="https://github.com/user-attachments/assets/eb62ea17-09c9-49b4-bce9-99f08ea2397a" />
+<br>
 
 
 **RECORDEMOS**
 
-Por lo pronto no tenemos conexion a una base de datos, por lo cual creamos una estructura llamada **Estudiante **que nos guardara la coleccion de estudiantes con sus calificaciones. 
+Por lo pronto no tenemos conexión a una base de datos, por lo cual creamos una estructura llamada **Estudiante **que nos guardara la colección de estudiantes con sus calificaciones. 
 
 La estructura no es suficiente, ya que esa estructura solo guarda 1 estudiante con un conjunto de calificaciones. 
 
-Tambien requerimos una lista del tipo de la estructura de Estudiantes para poder almacenar muchos estudiantes. 
+También requerimos una lista del tipo de la estructura de Estudiantes para poder almacenar muchos estudiantes. 
+
+Modificar el metodo Main para llamar el guardado del estudiante
 
 ```cs
+ List<Estudiante> estudiantes = new List<Estudiante>();
+
+case 1:
+    // 8. PROCEDIMIENTO
+    AgregarEstudiante(ref estudiantes);
+    break;
 
 ```
+<img width="85" alt="image" src="https://github.com/user-attachments/assets/9d95f6dc-94a8-4584-b930-e4f472d1bb45" />
+<br>
+¿En este punto se entiende por qué la lista **estudiantes ****se pasa como parámetro en una variable por referencia**?
 
