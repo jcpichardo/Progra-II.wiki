@@ -174,5 +174,29 @@ static void Main(string[] args)
     opcion = LeerEntero("\nSeleccione una opción:");
 }
 ```
+Creamos una estructura de control para las diferentes opciones del menu
+```cs
+switch (opcion)
+{
+    case 1:
+        // 8. PROCEDIMIENTO
+        Console.WriteLine("Aqui agregaremos al estudiante");
+        break;
+    case 2:
+        Console.WriteLine("Aqui mostraremos calificaciones");
+        break;
+    case 3:
+        Console.WriteLine("Saliendo del sistema...");
+        break;
+    default:
+        Console.WriteLine("Opción no válida");
+        break;
+}
+```
+Nos damos cuenta que sea cual sea la acción sobre el menu, el sistema termina, aunque no presione la opción 3. 
+
+¿Qué hacemos para que no suceda esto?
+
+<img width="85" alt="image" src="https://github.com/user-attachments/assets/9d95f6dc-94a8-4584-b930-e4f472d1bb45" />
 
 
