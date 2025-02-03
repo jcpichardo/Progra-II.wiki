@@ -163,6 +163,21 @@ static int LeerEntero(string mensaje)
     return resultado;
 }
 ```
+Antes de llamar a la función hagamos uso de los comentarios formato XML, esto nos sirve para tener bien documentados cada uno de nuestros métodos y funciones. 
+
+Arriba del comienzo de la función tecleen tres diagonales ///
+
+Aparecerá una estructura similar a esta donde se abrirá un patrón para la documentación del método. 
+
+```cs
+/// <summary>
+/// Funcion que devuelve el entero introducido por el usuario
+/// </summary>
+/// <param name="mensaje">Mensaje que indicara la instrucción al usuario</param>
+/// <returns>Retorna un entero que será la selección del usuario</returns>
+```
+
+
 Llamamos la función desde el método principal, después de mostrar el menú
 ```cs
 static void Main(string[] args)
@@ -243,4 +258,30 @@ Nos damos cuenta que sea cual sea la acción sobre el menu, el sistema termina, 
       } while (opcion != 3);
   }
 ```
+Vamos a debuguear para ver que pasa si introducimos letras, asi que pongamos un punto de interrupción en el Switch y en el método LeerEntero.
+
+
+Ahora sigamos con los requerimientos. 
+
+Se solicita dar de alta estudiantes con sus respectivas calificaciones. 
+
+Creamos el metodo AgregarEstudiante
+
+```cs
+static void AgregarEstudiante(ref List<Estudiante> lista)
+{
+  //Validando el que numero maximo de estudiantes
+  if (lista.Count >= MAX_ESTUDIANTES)
+  {
+      Console.WriteLine("¡Límite de estudiantes alcanzado!");
+      return;
+  }
+  //Si no revaso el limite, crear nuevo estudiante 
+  Estudiante nuevo = new Estudiante();
+  nuevo.Nombre = LeerCadena("Nombre del estudiante: ");
+}
+```
+Creando la función LeerCadena
+
+
 
