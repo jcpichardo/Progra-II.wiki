@@ -416,5 +416,6 @@ case 1:
 ```
 <img width="85" alt="image" src="https://github.com/user-attachments/assets/9d95f6dc-94a8-4584-b930-e4f472d1bb45" />
 <br>
-¿En este punto se entiende por qué la lista **estudiantes ****se pasa como parámetro en una variable por referencia**?
+
+**¿En este punto se entiende por qué la lista estudiantes se pasa como parámetro en una variable por referencia?**
 
