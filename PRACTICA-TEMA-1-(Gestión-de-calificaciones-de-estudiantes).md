@@ -196,14 +196,14 @@ switch (opcion)
 ```
 Nos damos cuenta que sea cual sea la acción sobre el menu, el sistema termina, aunque no presione la opción 3. 
 
-¿Qué hacemos para que no suceda esto?https://github.com/jcpichardo/Progra-II/wiki/_new
+¿Qué hacemos para que no suceda esto?
 
 <img width="85" alt="image" src="https://github.com/user-attachments/assets/9d95f6dc-94a8-4584-b930-e4f472d1bb45" />
-
+<br>
 <img width="97" alt="image" src="https://github.com/user-attachments/assets/eadf44cf-a4c9-4bfc-b44a-ffcbe45abdb3" />
-
+<br>
 <img width="97" alt="image" src="https://github.com/user-attachments/assets/eb62ea17-09c9-49b4-bce9-99f08ea2397a" />
-
+<br>
 ¿Que estructura de control podemos usar?
 
 ¿Les suena, estructura de control iterativa?
@@ -213,27 +213,34 @@ Nos damos cuenta que sea cual sea la acción sobre el menu, el sistema termina, 
 ¿Como se usa esto, tienen un ejemplo?
 
 ```cs
-do
-{
-    MostrarMenu();
-    opcion = LeerEntero("\nSeleccione una opción:");
+  static void Main(string[] args)
+  {
+      // 4. VARIABLES
+      int opcion;
 
-    switch (opcion)
-    {
-        case 1:
-            // 8. PROCEDIMIENTO
-            Console.WriteLine("Aqui agregaremos al estudiante");
-            break;
-        case 2:
-            Console.WriteLine("Aqui mostraremos calificaciones");
-            break;
-        case 3:
-            Console.WriteLine("Saliendo del sistema...");
-            break;
-        default:
-            Console.WriteLine("Opción no válida");
-            break;
-    }
-} while (opcion != 3);
+      do
+      {
+          MostrarMenu();
+          opcion = LeerEntero("\nSeleccione una opción:");
+
+          // 10. ESTRUCTURAS DE CONTROL (switch)
+          switch (opcion)
+          {
+              case 1:
+                  // 8. PROCEDIMIENTO
+                  Console.WriteLine("Aqui agregaremos al estudiante");
+                  break;
+              case 2:
+                  Console.WriteLine("Aqui mostraremos calificaciones");
+                  break;
+              case 3:
+                  Console.WriteLine("Saliendo del sistema...");
+                  break;
+              default:
+                  Console.WriteLine("Opción no válida");
+                  break;
+          }
+      } while (opcion != 3);
+  }
 ```
 
