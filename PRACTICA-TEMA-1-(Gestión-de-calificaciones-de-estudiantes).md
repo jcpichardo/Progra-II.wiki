@@ -176,6 +176,7 @@ static void Main(string[] args)
 ```
 Creamos una estructura de control para las diferentes opciones del menu
 ```cs
+// 10. ESTRUCTURAS DE CONTROL (switch)
 switch (opcion)
 {
     case 1:
@@ -195,13 +196,21 @@ switch (opcion)
 ```
 Nos damos cuenta que sea cual sea la acción sobre el menu, el sistema termina, aunque no presione la opción 3. 
 
-¿Qué hacemos para que no suceda esto?
+¿Qué hacemos para que no suceda esto?https://github.com/jcpichardo/Progra-II/wiki/_new
 
 <img width="85" alt="image" src="https://github.com/user-attachments/assets/9d95f6dc-94a8-4584-b930-e4f472d1bb45" />
 
 <img width="97" alt="image" src="https://github.com/user-attachments/assets/eadf44cf-a4c9-4bfc-b44a-ffcbe45abdb3" />
 
 <img width="97" alt="image" src="https://github.com/user-attachments/assets/eb62ea17-09c9-49b4-bce9-99f08ea2397a" />
+
+¿Que estructura de control podemos usar?
+
+¿Les suena, estructura de control iterativa?
+
+¿Les da una idea un bucle?
+
+¿Como se usa esto, tienen un ejemplo?
 
 ```cs
 do
