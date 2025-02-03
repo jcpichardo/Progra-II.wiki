@@ -199,4 +199,7 @@ Nos damos cuenta que sea cual sea la acción sobre el menu, el sistema termina, 
 
 <img width="85" alt="image" src="https://github.com/user-attachments/assets/9d95f6dc-94a8-4584-b930-e4f472d1bb45" />
 
+<img width="97" alt="image" src="https://github.com/user-attachments/assets/eadf44cf-a4c9-4bfc-b44a-ffcbe45abdb3" />
+
+<img width="97" alt="image" src="https://github.com/user-attachments/assets/eb62ea17-09c9-49b4-bce9-99f08ea2397a" />
 
