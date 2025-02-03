@@ -278,10 +278,30 @@ static void AgregarEstudiante(ref List<Estudiante> lista)
   }
   //Si no revaso el limite, crear nuevo estudiante 
   Estudiante nuevo = new Estudiante();
-  nuevo.Nombre = LeerCadena("Nombre del estudiante: ");
+ 
 }
 ```
+
+Para crear al estudiante necesitamos leer el nombre y sus materias con sus respectivas calificaciones. 
+
+Vamos a crearlas 
+
 Creando la función LeerCadena
 
+```cs
+ /// <summary>
+ /// Funcion para leer una cadena
+ /// </summary>
+ /// <param name="mensaje">Texti para indicar la instracción al usuario</param>
+ /// <returns>Returna una cadena, en caso de valor nulo, retorna una cadena vacia</returns>
+ static string LeerCadena(string mensaje)
+ {
+     string? respuesta ="";
+     Console.Write(mensaje);
+     respuesta = Console.ReadLine();
+     respuesta = respuesta is null ? "" : respuesta;
+     //respuesta = Console.ReadLine() ?? "";
+     return respuesta;
+ }```
 
 
