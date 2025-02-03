@@ -1,4 +1,4 @@
-### Gestión de calificaciones de estudiantes.
+# Gestión de calificaciones de estudiantes.
 
 # Requerimientos:
 
