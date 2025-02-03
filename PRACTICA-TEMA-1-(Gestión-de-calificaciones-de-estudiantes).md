@@ -93,12 +93,13 @@ Comenzamos con la declaración de constantes y vamos insertando comentarios en e
  private const double APROBADO = 7.0;
 ```
 
-Necesitamos donde guardar a los estuduiantes, para ello nos funciona una colección de registros llamada estructura..
+Necesitamos donde guardar a los estudiantes, para ello nos funciona una colección de registros llamada estructura..
 
 ```cs
 // 10. ESTRUCTURA (Registro para datos estudiantiles)
 struct Estudiante
 {
+    // 3. TIPOS DE DATOS (string, int, double, bool, List, Array)
     public string Nombre;
     public double[] Calificaciones;
 }
@@ -132,12 +133,46 @@ Creamos el menú solicitado
 ```cs
         static void MostrarMenu()
         {
-            Console.WriteLine("\nSistema de Calificaciones");
+            Console.WriteLine("\n\nSistema de Calificaciones");
             Console.WriteLine("1. Agregar estudiante");
             Console.WriteLine("2. Mostrar reporte");
             Console.WriteLine("3. Salir");
         }
 
+```
+Llamamos este método desde la función principal
+```cs
+//9. Funciones y metodos
+static void Main(string[] args)
+{
+    MostrarMenu();
+}
+```
+Corremos la aplicación
+
+Ahora creamos una función para la lectura del dato de entrada.
+
+```cs
+static int LeerEntero(string mensaje)
+{
+    int resultado;
+    //Mostramos mensaje de selección
+    Console.Write(mensaje);
+    //Leemos el dato 
+    int.TryParse(Console.ReadLine(), out resultado);
+    return resultado;
+}
+```
+Llamamos la función desde el método principal, después de mostrar el menú
+```cs
+static void Main(string[] args)
+{
+    // 4. VARIABLES
+    int opcion;
+
+    MostrarMenu();
+    opcion = LeerEntero("\nSeleccione una opción:");
+}
 ```
 
 
