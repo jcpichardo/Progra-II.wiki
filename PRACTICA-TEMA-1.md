@@ -1,3 +1,73 @@
+### Gestión de calificaciones de estudiantes.
+
+# Requerimientos:
+
+El sistema debe permitir:
+1.	Ingresar datos de estudiantes (nombre y calificaciones).
+2.	Validar que las calificaciones estén en el rango correcto (0-10).
+3.	Limitar el número máximo de estudiantes y materias.
+4.	Mostrar un reporte con el promedio de cada estudiante y su estado (aprobado/reprobado).
+5.	Proporcionar un menú interactivo para navegar entre opciones.
+6.	Garantizar que las entradas del usuario sean seguras y manejadas correctamente.
+
+# Flujo del programa:
+
+1.	Muestra un menú interactivo
+2.	Permite agregar estudiantes con sus calificaciones
+3.	Valida las entradas del usuario
+4.	Calcula promedios automáticamente
+5.	Muestra reportes con formato
+6.	Gestiona errores de entrada
+
+
+# Temas practicar
+
+1.	Comentarios:
+o	Comentarios XML en métodos
+o	Comentarios explicativos en secciones clave
+2.	Constantes:
+o	MAX_ESTUDIANTES, MAX_MATERIAS, APROBADO
+3.	Tipos de datos:
+o	Primitivos: int, double, bool, string
+o	Complejos: List<T>, Array, struct
+4.	Variables:
+o	Uso correcto de ámbitos (locales y de clase)
+o	Nomenclatura descriptiva
+
+5.	Operadores:
+o	Aritméticos: +, -, *, /
+o	Comparación: >, <, ==, >=
+o	Lógicos: &&, ||
+o	Asignación: =, +=
+6.	Sentencias:
+o	Declaraciones de variables
+o	Asignaciones
+o	Llamadas a métodos
+7.	Matrices:
+o	Arreglo unidimensional para calificaciones
+o	Lista genérica para estudiantes
+8.	Procedimientos:
+o	MostrarMenu()
+o	AgregarEstudiante()
+9.	Funciones:
+o	LeerCadena(), LeerEntero(), LeerDouble()
+o	LeerCalificacion()
+10.	Estructuras de control:
+o	if-else
+o	switch
+o	do-while
+o	for
+o	foreach
+
+
+
+
+
+
+
+
+
+
 # Creando el proyecto
 Abrimos Visual Studio y creamos una aplicación en consola.
 
