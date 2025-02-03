@@ -282,7 +282,7 @@ static void AgregarEstudiante(ref List<Estudiante> lista)
 }
 ```
 
-Para crear al estudiante necesitamos leer el nombre y sus materias con sus respectivas calificaciones. 
+Para crear al estudiante necesitamos leer el nombre y sus calificaciones. 
 
 Vamos a crearlas 
 
@@ -302,6 +302,41 @@ Creando la función LeerCadena
      respuesta = respuesta is null ? "" : respuesta;
      //respuesta = Console.ReadLine() ?? "";
      return respuesta;
- }```
+ }
+```
+Creando la funcion LeerCalificacion
 
+```cs
+ // 9. FUNCIÓN con retorno
+ static double LeerCalificacion(string mensaje)
+ {
+     double calificacion;
+     do
+     {
+         calificacion = LeerDouble(mensaje);
+         if (calificacion < 0 || calificacion > 100)
+         {
+             Console.WriteLine("La calificación debe ser entre 0 y 100");
+         }
+     } while (calificacion < 0 || calificacion > 100);
+     
+     return calificacion;
+ }
+```
+
+Creamos la funcion LeerDouble
+
+```cs
+ static double LeerDouble(string mensaje)
+ {
+     double resultado;
+     do
+     {
+         Console.Write(mensaje);
+     } while (!double.TryParse(Console.ReadLine(), out resultado));
+     
+     return resultado;
+ }
+
+```
 
