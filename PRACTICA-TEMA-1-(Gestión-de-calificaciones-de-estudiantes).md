@@ -128,6 +128,16 @@ class Program
     }
 }
 ```
+Creamos el menú solicitado 
+```cs
+        static void MostrarMenu()
+        {
+            Console.WriteLine("\nSistema de Calificaciones");
+            Console.WriteLine("1. Agregar estudiante");
+            Console.WriteLine("2. Mostrar reporte");
+            Console.WriteLine("3. Salir");
+        }
 
+```
 
 
