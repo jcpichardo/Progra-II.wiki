@@ -1,5 +1,3 @@
-# Gestión de calificaciones de estudiantes.
-
 # Requerimientos:
 
 El sistema debe permitir:
