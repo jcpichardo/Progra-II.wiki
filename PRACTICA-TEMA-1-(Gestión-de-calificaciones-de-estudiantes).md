@@ -339,4 +339,66 @@ Creamos la funcion LeerDouble
  }
 
 ```
+Regresamos al método inicial **AgregarEstudiante** para llamar a la funcion **LeerCadena** y **LeerCalificacion**
+
+```cs
+static void AgregarEstudiante(ref List<Estudiante> lista)
+{
+  //Validando el que numero maximo de estudiantes
+  if (lista.Count >= MAX_ESTUDIANTES)
+  {
+      Console.WriteLine("¡Límite de estudiantes alcanzado!");
+      return;
+  }
+  //Si no revaso el limite, crear nuevo estudiante 
+  Estudiante nuevo = new Estudiante();
+ 
+  nuevo.Nombre = LeerCadena("Nombre del estudiante: ");
+  //Validar que el nombre no sea un vacio
+  if (nuevo.Nombre== "")
+      return;
+
+  // 7. MATRIZ para calificaciones
+  nuevo.Calificaciones = new double[MAX_MATERIAS];
+
+  for (int i = 0; i < MAX_MATERIAS; i++)
+  {
+      nuevo.Calificaciones[i] = LeerCalificacion($"Calificación {i + 1}: ");
+  }
+
+  lista.Add(nuevo);
+  Console.WriteLine("!Estudiante agregado correctamente!");
+}
+```
+Ahora regresamos al metodo **Main ** para llamar a la funcion **AgregarEstudiante**
+
+Pero antes. 
+
+<img width="85" alt="image" src="https://github.com/user-attachments/assets/9d95f6dc-94a8-4584-b930-e4f472d1bb45" />
+<br>
+
+¿Que necesitamos para guardar los estudiantes?
+
+¿Que creamos al inicio de la práctica?
+
+<img width="97" alt="image" src="https://github.com/user-attachments/assets/eadf44cf-a4c9-4bfc-b44a-ffcbe45abdb3" />
+<br>
+<img width="97" alt="image" src="https://github.com/user-attachments/assets/eb62ea17-09c9-49b4-bce9-99f08ea2397a" />
+<br>
+
+
+
+
+
+**RECORDEMOS**
+
+Por lo pronto no tenemos conexion a una base de datos, por lo cual creamos una estructura llamada **Estudiante **que nos guardara la coleccion de estudiantes con sus calificaciones. 
+
+La estructura no es suficiente, ya que esa estructura solo guarda 1 estudiante con un conjunto de calificaciones. 
+
+Tambien requerimos una lista del tipo de la estructura de Estudiantes para poder almacenar muchos estudiantes. 
+
+```cs
+
+```
 
