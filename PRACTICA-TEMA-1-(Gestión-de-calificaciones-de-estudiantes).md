@@ -113,7 +113,7 @@ static void Main(string[] args)
 ¿Por que es estatico?
 
 Ejemplo para ejecutar el proyecto si **Main NO fuera estático**
-```csharp
+```cs
 class Program
 {
     void Main(string[] args) 
@@ -128,7 +128,6 @@ class Program
     }
 }
 
-````
 
 
 
