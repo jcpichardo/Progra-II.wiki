@@ -12,3 +12,12 @@ namespace PracticaIntegradora
     }
 }
 ````
+Comenzamos con la declaración de constantes y vamos insertando comentarios en el codigo.
+
+````
+ // 1. COMENTARIOS
+ // 2. CONSTANTES
+ private const int MAX_ESTUDIANTES = 3;
+ private const int MAX_MATERIAS = 2;
+ private const double APROBADO = 6.0;
+````
