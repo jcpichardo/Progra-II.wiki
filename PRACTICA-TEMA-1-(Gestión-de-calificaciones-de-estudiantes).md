@@ -103,3 +103,32 @@ struct Estudiante
     public double[] Calificaciones;
 }
 ````
+Creamos nuestra función de inicio
+````
+static void Main(string[] args)
+{
+}
+````
+¿Por que el Main no tiene public o private?
+¿Por que es estatico?
+
+Ejemplo para ejecutar el proyecto si **Main NO fuera estático**
+````
+class Program
+{
+    void Main(string[] args) 
+    {
+        Console.WriteLine("Hola Mundo");
+    }
+
+    static void Ejecutar()
+    {
+        Program p = new Program(); // Crear instancia
+        p.Main(new string[] {});   // Llamar al método
+    }
+}
+
+````
+
+
+
