@@ -17,7 +17,18 @@ Comenzamos con la declaración de constantes y vamos insertando comentarios en e
 ````
  // 1. COMENTARIOS
  // 2. CONSTANTES
- private const int MAX_ESTUDIANTES = 3;
- private const int MAX_MATERIAS = 2;
- private const double APROBADO = 6.0;
+ private const int MAX_ESTUDIANTES = 5;
+ private const int MAX_MATERIAS = 4;
+ private const double APROBADO = 7.0;
+````
+
+Necesitamos donde guardar a los estuduiantes, para ello nos funciona una colección de registros llamada estructura..
+
+````
+// 10. ESTRUCTURA (Registro para datos estudiantiles)
+struct Estudiante
+{
+    public string Nombre;
+    public double[] Calificaciones;
+}
 ````
