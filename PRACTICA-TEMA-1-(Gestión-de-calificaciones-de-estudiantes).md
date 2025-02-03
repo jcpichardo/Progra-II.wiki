@@ -203,3 +203,28 @@ Nos damos cuenta que sea cual sea la acción sobre el menu, el sistema termina, 
 
 <img width="97" alt="image" src="https://github.com/user-attachments/assets/eb62ea17-09c9-49b4-bce9-99f08ea2397a" />
 
+```cs
+do
+{
+    MostrarMenu();
+    opcion = LeerEntero("\nSeleccione una opción:");
+
+    switch (opcion)
+    {
+        case 1:
+            // 8. PROCEDIMIENTO
+            Console.WriteLine("Aqui agregaremos al estudiante");
+            break;
+        case 2:
+            Console.WriteLine("Aqui mostraremos calificaciones");
+            break;
+        case 3:
+            Console.WriteLine("Saliendo del sistema...");
+            break;
+        default:
+            Console.WriteLine("Opción no válida");
+            break;
+    }
+} while (opcion != 3);
+```
+
