@@ -75,40 +75,40 @@ Abrimos Visual Studio y creamos una aplicación en consola.
 
 Borramos cualquier codigo creado y creamos nuestra clase con su namespace.
 
-````
+```cs
 namespace PracticaIntegradora
 {
     class Program
     {
     }
 }
-````
+
 Comenzamos con la declaración de constantes y vamos insertando comentarios en el codigo.
 
-````
+```cs
  // 1. COMENTARIOS
  // 2. CONSTANTES
  private const int MAX_ESTUDIANTES = 5;
  private const int MAX_MATERIAS = 4;
  private const double APROBADO = 7.0;
-````
+
 
 Necesitamos donde guardar a los estuduiantes, para ello nos funciona una colección de registros llamada estructura..
 
-````
+```cs
 // 10. ESTRUCTURA (Registro para datos estudiantiles)
 struct Estudiante
 {
     public string Nombre;
     public double[] Calificaciones;
 }
-````
+
 Creamos nuestra función de inicio
-````
+```cs
 static void Main(string[] args)
 {
 }
-````
+
 ¿Por que el Main no tiene public o private?
 ¿Por que es estatico?
 
