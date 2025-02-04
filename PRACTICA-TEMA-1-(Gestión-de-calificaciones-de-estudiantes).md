@@ -474,3 +474,11 @@ Operador ternario (? :):
 Si respuesta es null, asigna "" (cadena vacía).
 Si respuesta no es null, deja el mismo valor de respuesta.
 
+Finalmente, hacemos el llamado en el método **Main**
+```cs
+case 2:
+    MostrarReporte(estudiantes);
+    break;
+```
+
+
