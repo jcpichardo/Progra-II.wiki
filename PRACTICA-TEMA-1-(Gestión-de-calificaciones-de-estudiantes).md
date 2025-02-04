@@ -302,7 +302,6 @@ Creando la función LeerCadena
  {
      string? respuesta ="";
      Console.Write(mensaje);
-     respuesta = Console.ReadLine();
      //respuesta = respuesta is null ? "" : respuesta; Esta sintaxis la ocuparemos en otro ejemplo
      respuesta = Console.ReadLine() ?? "";
      return respuesta;
