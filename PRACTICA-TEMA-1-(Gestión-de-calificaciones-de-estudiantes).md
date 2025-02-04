@@ -303,11 +303,24 @@ Creando la función LeerCadena
      string? respuesta ="";
      Console.Write(mensaje);
      respuesta = Console.ReadLine();
-     respuesta = respuesta is null ? "" : respuesta;
-     //respuesta = Console.ReadLine() ?? "";
+     //respuesta = respuesta is null ? "" : respuesta; Esta sintaxis la ocuparemos en otro ejemplo
+     respuesta = Console.ReadLine() ?? "";
      return respuesta;
  }
 ```
+**Validación de null**
+El operador ?? (null-coalescing operator) es el que maneja la validación de nulos aquí. Si Console.ReadLine() devuelve un null, el operador ?? lo reemplaza por "", evitando que respuesta sea null.
+Seria lo mismo que tener esto:
+
+```cs
+respuesta = Console.ReadLine();
+if (respuesta == null)
+{
+    respuesta = "";
+}
+```
+
+
 Creando la funcion LeerCalificacion
 
 ```cs
@@ -418,4 +431,46 @@ case 1:
 <br>
 
 **¿En este punto se entiende por qué la lista estudiantes se pasa como parámetro en una variable por referencia?**
+
+Hagamos ahora la funcion de **MostrarReporte**
+
+
+
+
+Pregunta
+
+<img width="85" alt="image" src="https://github.com/user-attachments/assets/9d95f6dc-94a8-4584-b930-e4f472d1bb45" />
+<br>
+
+¿Por que en este caso no pasamos como variable por referencia la lista de estudiantes?
+
+```cs
+static void MostrarReporte(List<Estudiante> estudiantes)
+{
+    if (estudiantes.Count == 0)
+    {
+        Console.WriteLine("No hay estudiantes registrados");
+        return;
+    }
+
+    Console.WriteLine("\nReporte de Calificaciones");
+    Console.WriteLine("=========================");
+
+    // 10. ESTRUCTURAS DE CONTROL (foreach, if-else)
+    foreach (var estudiante in estudiantes)
+    {
+        double promedio = estudiante.Calificaciones.Average();
+        bool aprobado = promedio >= APROBADO;
+
+        Console.WriteLine($"\nEstudiante: {estudiante.Nombre}");
+        Console.WriteLine($"Promedio: {promedio:N2}");
+        Console.WriteLine($"Estado: {(aprobado ? "APROBADO" : "REPROBADO")}");
+    }
+}
+```
+Nota: 
+
+Operador ternario (? :):
+Si respuesta es null, asigna "" (cadena vacía).
+Si respuesta no es null, deja el mismo valor de respuesta.
 
