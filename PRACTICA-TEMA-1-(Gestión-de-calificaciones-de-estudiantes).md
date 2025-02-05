@@ -480,4 +480,16 @@ case 2:
     break;
 ```
 
+# Creando la aplicacion de consola desde VSCode
+
+1. Instala .NET SDK: Asegúrate de tener el .NET SDK instalado en tu sistema. Puedes descargarlo desde [aquí](vscode-file://vscode-app/c:/Users/carlo/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/code/electron-sandbox/workbench/workbench.html).
+
+2. Crea un nuevo proyecto de consola: Usa el comando dotnet new para crear un nuevo proyecto de consola.
+dotnet new console -o my-console-app
+cd my-console-app
+
+3. Abre el proyecto en Visual Studio Code:
+code .
+
+4. Escribe el código: El archivo Program.cs se crea automáticamente.
 
