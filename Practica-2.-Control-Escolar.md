@@ -1,7 +1,7 @@
 # 🚧 Sección en construcción 🚧  
 Esta sección está siendo revisada y no está disponible temporalmente.
 
-<!-- 
+<!--  -->
 
 # Creando el proyecto. 
 
@@ -29,7 +29,7 @@ Agregamos una nueva forma a la vista.
 ![image](https://github.com/user-attachments/assets/584fb18f-60be-47ec-ab8f-a7661c852575)
 
 
-Corremos y observamnos el error 
+Corremos y observamos el error 
 
 ![image](https://github.com/user-attachments/assets/f48cb26d-2ad1-4e45-8f14-561a7bc7d654)
 
@@ -66,7 +66,17 @@ static class Program
 
 ```
 
- -->
+Hagamos las siguientes modificaciones a la interface de login:
+
+
+1. Arrastramos un boton para iniciar sesión 
+2. Arrastramos un boton para cancelar la acción 
+3. Nos dirigimos a la página de iconfinder para buscar algunos iconos para los botones 
+
+https://www.iconfinder.com/
+
+
+
 
 
 
