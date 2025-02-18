@@ -1,7 +1,7 @@
 # 🚧 Sección en construcción 🚧  
 Esta sección está siendo revisada y no está disponible temporalmente.
 
-<!--  -->
+<!-- 
 
 # Creando el proyecto. 
 
@@ -66,7 +66,7 @@ static class Program
 
 ```
 
-
+ -->
 
 
 
