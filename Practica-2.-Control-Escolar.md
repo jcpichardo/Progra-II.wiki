@@ -1,3 +1,19 @@
 # Creando el proyecto. 
 
 ![image](https://github.com/user-attachments/assets/967690d5-66c8-4cf2-9809-ee3e09daa4d5)
+
+# Estructurando el proyecto 
+
+Creamos las capas MVC
+
+![image](https://github.com/user-attachments/assets/f36a4158-d3e2-415d-a805-e55681d3457d)
+
+
+Creamos dos capas mas, una para la logica de negocio y otra para el acceso a datos
+
+![image](https://github.com/user-attachments/assets/8e206d9b-5173-4746-9618-fb25f91868df)
+
+Creamos una capa mas llamada Utilidades para metodos auxiliares como validaciones o conversiones 
+
+![image](https://github.com/user-attachments/assets/77b6db38-f24a-4f5e-becd-51e48f5fff4d)
+
