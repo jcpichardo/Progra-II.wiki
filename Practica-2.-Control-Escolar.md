@@ -39,7 +39,8 @@ Para corregir el error:
 
 Dentro de la clase debemos colocar el main
 
- static class Program
+```cs
+static class Program
  {
      /// <summary>
      /// STA (Single-Threaded Apartment) es un modelo de subprocesos (threads) 
@@ -62,6 +63,15 @@ Dentro de la clase debemos colocar el main
          Application.Run(new View.Login());
      }
  }
+
+```
+
+
+
+
+
+
+ 
 
 
 -->
