@@ -1,6 +1,7 @@
 # 🚧 Sección en construcción 🚧  
 Esta sección está siendo revisada y no está disponible temporalmente.
 
+<!-- 
 
 # Creando el proyecto. 
 
@@ -26,5 +27,10 @@ Creamos una capa mas llamada Utilidades para metodos auxiliares como validacione
 Agregamos una nueva forma a la vista.
 
 ![image](https://github.com/user-attachments/assets/584fb18f-60be-47ec-ab8f-a7661c852575)
+
+
+
+
+-->
 
 
