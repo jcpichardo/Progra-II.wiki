@@ -29,7 +29,13 @@ Agregamos una nueva forma a la vista.
 ![image](https://github.com/user-attachments/assets/584fb18f-60be-47ec-ab8f-a7661c852575)
 
 
+Corremos y observamnos el error 
 
+![image](https://github.com/user-attachments/assets/f48cb26d-2ad1-4e45-8f14-561a7bc7d654)
+
+Para corregir el error:
+
+1. Agregrar en la raiz del proyecto una clase Program.cs
 
 -->
 
