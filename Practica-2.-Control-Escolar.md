@@ -17,3 +17,10 @@ Creamos una capa mas llamada Utilidades para metodos auxiliares como validacione
 
 ![image](https://github.com/user-attachments/assets/77b6db38-f24a-4f5e-becd-51e48f5fff4d)
 
+# Login 
+
+Agregamos una nueva forma a la vista.
+
+![image](https://github.com/user-attachments/assets/584fb18f-60be-47ec-ab8f-a7661c852575)
+
+
