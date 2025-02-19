@@ -75,11 +75,11 @@ Hagamos las siguientes modificaciones a la interface de login:
 
 https://www.iconfinder.com/
 
+4. Ahora arrastramos dos cajas de texto y dos labels, para nombre de usuario y contraseña.
 
+5. Corremos el peroyecto y probamos las cajas de texto
 
-
-
-
+6. ¿Que pasa si maximizan la interface?
 
  
 
