@@ -81,6 +81,9 @@ https://www.iconfinder.com/
 
 6. ¿Que pasa si maximizan la interface?
 
+7. Tenemos que desactivar el maximizar.
+
+![image](https://github.com/user-attachments/assets/a2d0a387-1a21-4dd0-948a-e7ff91e10555)
  
 
 
