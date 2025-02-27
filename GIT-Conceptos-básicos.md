@@ -1,4 +1,4 @@
-**RAMA LOCAL **
+**RAMA LOCAL**
 
 Versión del código con mis cambios que esta almacenada en mi computadora. 
 
@@ -6,7 +6,7 @@ Ejemplo
 
 Rama: dev
 
-**RAMA REMOTA **
+**RAMA REMOTA**
 
 Versión del código con mis cambios que esta almacenada en el servidor de GIT. 
 
@@ -14,7 +14,7 @@ Ejemplo
 
 Rama: origin/dev
 
-**PULL **
+**PULL**
 
 Obtiene los cambios de la rama remota a la rama local 
 
