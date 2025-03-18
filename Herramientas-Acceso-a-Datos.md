@@ -44,7 +44,6 @@ Trace: Para información muy detallada como valores de parámetros
 
 <img width="574" alt="image" src="https://github.com/user-attachments/assets/228febcc-c3f2-4d94-98d9-217c31c17ea6" />
 
-<img width="566" alt="image" src="https://github.com/user-attachments/assets/da1b97e3-9bec-4915-ab23-d2582fa5ed6d" />
 
 
  
