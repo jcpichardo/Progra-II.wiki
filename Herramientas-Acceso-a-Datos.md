@@ -188,5 +188,28 @@ namespace ProyectoEscolar.Utilities
 }
 ```
 
+# Inicialización del log de Errores
+
+Colocar las siguientes lineas en la clase Program.cs
+
+Namespaces
+```cs
+using NLog;
+using ProyectoEscolar.Utilities;
+```
+
+Variable global
+``` cs
+     // Logger para el programa principal
+     private static Logger _logger;
+```
+Inicialización dentro del Main()
+```cs
+
+            // Inicializar el sistema de logging
+            LoggingManager.ConfigureLogging();
+            _logger = LoggingManager.GetLogger("ControlEscolar.Program");
+            _logger.Info("Aplicación iniciada");
+```
 
  
