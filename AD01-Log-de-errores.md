@@ -5,105 +5,95 @@ Esta clase nos servirá para configurar el log de errores de nuestro proyecto.
 
 ```cs
 using System;
+using System.Diagnostics;
 using System.IO;
+using Microsoft.VisualBasic.Logging;
 using NLog;
 using NLog.Config;
 using NLog.Targets;
 
-namespace ProyectoEscolar.Utilities
+namespace ControlEscolar.Utilities
 {
     /// <summary>
-    /// Clase utilitaria para configurar y manejar el logging en todo el proyecto.
+    /// Clase utilitaria para configurar y manejar el logging en el proyecto.
     /// </summary>
     public static class LoggingManager
     {
         private static bool _isConfigured = false;
-        
+
         /// <summary>
-        /// Configura NLog para todo el proyecto. Este método debe llamarse al inicio de la aplicación.
+        /// Configura NLog para el proyecto. Este método debe llamarse al inicio de la aplicación.
         /// </summary>
         public static void ConfigureLogging()
         {
-            // Evitar configurar múltiples veces
+            // Si ya está configurado, no hacer nada
             if (_isConfigured)
                 return;
-            
+
             try
             {
-                // Crear una nueva configuración
+                // Crear configuración básica
                 LoggingConfiguration config = new LoggingConfiguration();
-                
-                // Crear directorio de logs si no existe
+
+                // Crear directorio de logs
                 string logDirectory = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "logs");
                 if (!Directory.Exists(logDirectory))
                 {
                     Directory.CreateDirectory(logDirectory);
                 }
-                
-                // Target para errores - archivo separado
-                FileTarget errorFileTarget = new FileTarget
-                {
-                    Name = "errorfile",
-                    FileName = Path.Combine(logDirectory, "error-${shortdate}.log"),
-                    Layout = "${longdate} | ${level:uppercase=true} | ${logger} | ${message} ${exception:format=ToString}"
-                };
-                
-                // Target para logs generales
+
+                // Target para todos los logs
                 FileTarget logFileTarget = new FileTarget
                 {
                     Name = "logfile",
-                    FileName = Path.Combine(logDirectory, "all-${shortdate}.log"),
-                    Layout = "${longdate} | ${level:uppercase=true} | ${logger} | ${message}"
+                    FileName = Path.Combine(logDirectory, "app-${shortdate}.log"),
+                    Layout = "${longdate} | ${level:uppercase=true} | ${logger} | ${message} ${exception:format=ToString}"
                 };
-                
-                // Target para debug - contiene información detallada
-                FileTarget debugFileTarget = new FileTarget
-                {
-                    Name = "debugfile",
-                    FileName = Path.Combine(logDirectory, "debug-${shortdate}.log"),
-                    Layout = "${longdate} | ${level:uppercase=true} | ${logger} | ${callsite} | ${message}"
-                };
-                
+
                 // Target para logs de base de datos
                 FileTarget dbFileTarget = new FileTarget
                 {
                     Name = "dbfile",
-                    FileName = Path.Combine(logDirectory, "database-${shortdate}.log"),
-                    Layout = "${longdate} | ${level:uppercase=true} | ${message}"
+                    FileName = Path.Combine(logDirectory, "db-${shortdate}.log"),
+                    Layout = "${longdate} | ${level:uppercase=true} | ${message} ${exception:format=ToString}"
                 };
-                
+
                 // Reglas para enrutamiento de logs
-                
-                // Errores y fatales van al archivo de errores (cualquier origen)
-                config.AddRule(LogLevel.Error, LogLevel.Fatal, errorFileTarget);
-                
-                // Todos los mensajes van al archivo general
-                config.AddRule(LogLevel.Info, LogLevel.Fatal, logFileTarget);
-                
-                // Logs de debug solo van al archivo de debug (incluye Trace)
-                config.AddRule(LogLevel.Trace, LogLevel.Debug, debugFileTarget);
-                
-                // Logs específicos de base de datos
-                config.AddRuleForLogger("ProyectoEscolar.Data.*", LogLevel.Debug, LogLevel.Fatal, dbFileTarget);
-                
+
+                // Logs de base de datos van a su archivo específico
+                config.AddRule(LogLevel.Trace, LogLevel.Fatal, dbFileTarget, "ControlEscolar.Data*");
+
+                // Todos los demás logs van al archivo general
+                config.AddRule(LogLevel.Trace, LogLevel.Fatal, logFileTarget);
+
+
+
+                //Jerarquía de niveles de log en NLog
+                //En NLog, los niveles de log de menor a mayor severidad son:
+
+                //Trace(el más detallado)
+                //Debug
+                //Info
+                //Warn
+                //Error
+                //Fatal(el más severo)
+
+
                 // Aplicar la configuración
                 LogManager.Configuration = config;
-                
+
                 _isConfigured = true;
-                
+
                 // Registrar que se ha configurado correctamente
                 Logger logger = LogManager.GetLogger("LoggingManager");
                 logger.Info("Sistema de logging configurado correctamente");
             }
             catch (Exception ex)
             {
-                // En caso de error, intentar escribir a la consola o a un archivo simple
+                // Si falla la configuración, escribir a un archivo simple
                 try
                 {
                     string errorMsg = $"Error al configurar el sistema de logging: {ex.Message}";
-                    Console.WriteLine(errorMsg);
-                    
-                    // Intenta escribir a un archivo de emergencia
                     string emergencyLog = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "log_error.txt");
                     File.AppendAllText(emergencyLog, $"{DateTime.Now}: {errorMsg}\n{ex}\n\n");
                 }
@@ -113,20 +103,20 @@ namespace ProyectoEscolar.Utilities
                 }
             }
         }
-        
+
         /// <summary>
         /// Obtiene un logger con el nombre especificado
         /// </summary>
-        /// <param name="loggerName">Nombre del logger, normalmente el nombre completo de la clase</param>
+        /// <param name="loggerName">Nombre del logger</param>
         /// <returns>Una instancia de Logger</returns>
         public static Logger GetLogger(string loggerName)
         {
             if (!_isConfigured)
                 ConfigureLogging();
-                
+
             return LogManager.GetLogger(loggerName);
         }
-        
+
         /// <summary>
         /// Obtiene un logger para la clase llamadora
         /// </summary>
@@ -135,7 +125,7 @@ namespace ProyectoEscolar.Utilities
         {
             if (!_isConfigured)
                 ConfigureLogging();
-                
+
             return LogManager.GetCurrentClassLogger();
         }
     }
@@ -149,19 +139,18 @@ Colocar las siguientes lineas en la clase Program.cs
 Namespaces
 ```cs
 using NLog;
-using ProyectoEscolar.Utilities;
+using ControlEscolar.Utilities;
 ```
 
 Variable global
 ``` cs
 // Logger para el programa principal
-private static Logger _logger;
+private static Logger? _logger;
 ```
 
 Inicialización dentro del Main()
 ```cs
 // Inicializar el sistema de logging
-LoggingManager.ConfigureLogging();
 _logger = LoggingManager.GetLogger("ControlEscolar.Program");
 _logger.Info("Aplicación iniciada");
 ```
