@@ -154,5 +154,6 @@ Inicialización dentro del Main()
 _logger = LoggingManager.GetLogger("ControlEscolar.Program");
 _logger.Info("Aplicación iniciada");
 ```
+Corremos la aplicación y vemos la creación de los LOGS
 
  
