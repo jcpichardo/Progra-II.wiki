@@ -6,7 +6,7 @@
 
 Ya tenemos el proytecto creado.
 
-Ahora vamos a crear la BD.
+# Creación de la base de datos.
 
 ![image](https://github.com/user-attachments/assets/fa6a6a05-7605-4f69-a910-56a17b325b98)
 
