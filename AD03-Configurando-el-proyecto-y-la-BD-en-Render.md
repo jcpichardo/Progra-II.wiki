@@ -1,0 +1,16 @@
+# Creación del proyecto
+
+![image](https://github.com/user-attachments/assets/288bb3c7-15ca-46ec-8018-a870ee2aa7fb)
+
+![image](https://github.com/user-attachments/assets/a53ddd70-318d-437a-8cbe-201cfe90900e)
+
+Ya tenemos el proytecto creado.
+
+Ahora vamos a crear la BD.
+
+![image](https://github.com/user-attachments/assets/fa6a6a05-7605-4f69-a910-56a17b325b98)
+
+
+![image](https://github.com/user-attachments/assets/433ad53b-9ce8-47a5-b711-c32a52d725ac)
+
+![image](https://github.com/user-attachments/assets/55ce157d-b444-48b0-9dfe-f8d8caf8082e)
