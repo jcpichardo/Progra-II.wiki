@@ -156,4 +156,48 @@ _logger.Info("Aplicación iniciada");
 ```
 Corremos la aplicación y vemos la creación de los LOGS
 
+Vamos a probar mas opciones de log en la ventana de Login.
+
+```cs
+using NLog;
+
+
+private static readonly Logger _logger = LoggingManager.GetLogger("ControlEscolar.View.frmLogin");
+
+
+ private void Login_Load(object sender, EventArgs e)
+ {
+     _logger.Info("Usuario accedio ha iniciar sesión");
+     _logger.Warn("Espacio en disco bajo");
+     try
+     {
+         // Aquí provocamos una primera excepción
+         try
+         {
+             int divisor = 0;
+             int resultado = 10 / divisor; // Esto generará una DivideByZeroException
+         }
+         catch (DivideByZeroException ex)
+         {
+             // Capturamos la primera excepción y la envolvemos en otra
+             throw new ApplicationException("Error al realizar el cálculo en la aplicación", ex);
+         }
+     }
+     catch (Exception ex)
+     {
+         // Aquí puedes manejar la excepción que contiene la inner exception
+         _logger.Error(ex, "Se produjo un error en la operación");
+
+         // O registrar específicamente usando la inner exception
+         if (ex.InnerException != null)
+         {
+             _logger.Fatal(ex, $"Error crítico con detalle interno: {ex.InnerException.Message}");
+         }
+     }
+ }
+
+
+
+```
+
  
