@@ -40,8 +40,9 @@ CREATE SCHEMA IF NOT EXISTS escolar;
 CREATE TABLE seguridad.personas (
     id SERIAL PRIMARY KEY,  -- En PostgreSQL se usa SERIAL en lugar de IDENTITY
     nombre_completo VARCHAR(255) NOT NULL,
-    correo VARCHAR(100) NULL,  -- Correo electrónico de la persona
-    telefono VARCHAR(15) NULL,  -- Número de teléfono de la persona
+    correo VARCHAR(100) NOT NULL,  -- Correo electrónico de la persona
+    telefono VARCHAR(15) NOT NULL,  -- Número de teléfono de la persona
+    curp VARCHAR(18) NOT NULL, -- CURP  de la persona
     fecha_nacimiento DATE NULL,  -- Fecha de nacimiento de la persona
     estatus BOOLEAN NOT NULL DEFAULT TRUE  -- En PostgreSQL se usa BOOLEAN en lugar de BIT
 );
