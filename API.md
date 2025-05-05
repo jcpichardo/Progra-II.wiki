@@ -4,8 +4,8 @@ Actualmente tenemos un proyecto de Windows Forms, el cual no es compatible con u
 
 Comenzaremos con separar el proyecto de la siguiente manera:
 
-1. Aplicación Windows Forms
-2. Biblioteca de clases (todo el backend, Controllers, Data, PostgresSQLDataAcces) 
+**1. Aplicación Windows Forms**
+**2. Biblioteca de clases (todo el backend, Controllers, Data, PostgresSQLDataAcces) **
 
 Nuestra aplicación windows forms, ahora consumirá todo a través de esta biblioteca de clases 
 
