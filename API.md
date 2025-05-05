@@ -38,4 +38,8 @@ Recompilamos la solución y vemos que tenemos muchos errores ya que ahora tenemo
 
 ![image](https://github.com/user-attachments/assets/bb6fa7a2-f629-4286-8ac2-e32c3b2aeb07)
 
+Muchos errores de la compilación son porque nuestro proyecto ControlEscolarCore no tiene instalados los paquetes Nuget.
+
+![image](https://github.com/user-attachments/assets/802dbec7-0d9e-463b-9b36-f84d8b1f148b)
+
 
