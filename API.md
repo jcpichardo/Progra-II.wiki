@@ -42,6 +42,12 @@ Muchos errores de la compilación son porque nuestro proyecto ControlEscolarCore
 
 ![image](https://github.com/user-attachments/assets/802dbec7-0d9e-463b-9b36-f84d8b1f148b)
 
-El siguiente 
+El siguiente paso sera cambiar el nombre del namespace a todas las clases de nuestra biblioteca de clases 
+![image](https://github.com/user-attachments/assets/918897ac-f74c-4505-8ccc-4b1df4b59714)
+
+Apuntamos a los nuevos nombres y compilamos nuestra biblioteca de clases.
+
+**EL OBJETIVO ES COMPILAR SIN ERRORES NUESTRA BILBLIOTECA DE CLAES PARA LLAMARLA EN NUESTRO PROYECTO EN LA VISTA**
+
 
 
