@@ -4,8 +4,9 @@ Actualmente tenemos un proyecto de Windows Forms, el cual no es compatible con u
 
 Comenzaremos con separar el proyecto de la siguiente manera:
 
-**1. Aplicación Windows Forms**
-**2. Biblioteca de clases (todo el backend, Controllers, Data, PostgresSQLDataAcces) **
+1. Aplicación Windows Forms
+2. Biblioteca de clases (todo el backend, Controllers, Data, PostgresSQLDataAcces)
+
 
 Nuestra aplicación windows forms, ahora consumirá todo a través de esta biblioteca de clases 
 
@@ -22,7 +23,19 @@ Nuestra aplicación windows forms, ahora consumirá todo a través de esta bibli
 ![image](https://github.com/user-attachments/assets/e24c275d-37ed-49f6-a3cc-609d415bbc94)
 
 
-4. Vamos a mover 
+4. Vamos a mover los siguientes capas a ControlEscolarCore
 
-![image](https://github.com/user-attachments/assets/32612145-bc98-48fa-b365-03eefdda4a8f)
+![image](https://github.com/user-attachments/assets/7d3f65a5-ebaa-455c-9f0d-5c94c4ccd13c)
+
+Nuesto proyecto ahora debe quedar estructurado de la siguiente manera: 
+
+![image](https://github.com/user-attachments/assets/b43474ef-a0b9-478d-8ba6-dbd538528911)
+
+ControlEscolarCore es nuestra biblioteca de clases y aqui tenemos todo el backend, exportable a cualquier proyecto.
+
+
+Recompilamos la solución y vemos que tenemos muchos errores ya que ahora tenemos que llamar todo el backend de la biblioteca de clases 
+
+![image](https://github.com/user-attachments/assets/bb6fa7a2-f629-4286-8ac2-e32c3b2aeb07)
+
 
