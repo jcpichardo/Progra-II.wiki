@@ -42,4 +42,6 @@ Muchos errores de la compilación son porque nuestro proyecto ControlEscolarCore
 
 ![image](https://github.com/user-attachments/assets/802dbec7-0d9e-463b-9b36-f84d8b1f148b)
 
+El siguiente 
+
 
