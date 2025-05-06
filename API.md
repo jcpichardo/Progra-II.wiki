@@ -82,7 +82,11 @@ Para resolver este problema, realizaremos lo siguiente
 
 <img width="414" alt="image" src="https://github.com/user-attachments/assets/e4ce2ba9-9564-4516-9006-45251efdc5cb" />
 
+4. Corregir todos los errores que se presenten apuntando a la biblioteca de clases. 
 
+LA APLICACIÓN DEBE CORRER Y FUNCIONAR DE MANERA CORRECTA ESTRUCTURADA DE LA SIGUIENTE MANERA. 
+
+<img width="228" alt="image" src="https://github.com/user-attachments/assets/407b5955-19e0-47bd-8099-d7a3571c57f4" />
 
 
 
