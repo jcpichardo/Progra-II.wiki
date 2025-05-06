@@ -49,5 +49,32 @@ Apuntamos a los nuevos nombres y compilamos nuestra biblioteca de clases.
 
 **EL OBJETIVO ES COMPILAR SIN ERRORES NUESTRA BILBLIOTECA DE CLAES PARA LLAMARLA EN NUESTRO PROYECTO EN LA VISTA**
 
+Un error importante se da tambien al no detectar el objeto ConfigurationManager
+
+<img width="374" alt="image" src="https://github.com/user-attachments/assets/3b2bcfe3-414e-467e-bd7b-27d67c376695" />
+
+Instalemos el nuget en el proyecto. 
+
+<img width="481" alt="image" src="https://github.com/user-attachments/assets/665f914d-2f1c-4af5-a6c4-419f00e1451a" />
+
+**CON ESTO QUEDA COMPILADO DE MANERA CORRECTA NUESTA BIBLIOTECA DE CLASES**
+
+Intentamos compilar la aplicación Widows Forma y observamos que tiene ERRORES por que no existe ningun objeto del backend
+
+Para resolver este problema, realizaremos lo siguiente 
+
+1. Incluiremos como referencia nuestra biblioteca de clases. 
+
+<img width="338" alt="image" src="https://github.com/user-attachments/assets/60897f8b-d2fd-4cb2-a63c-5b81013a3bc7" />
+<br/>
+
+<img width="598" alt="image" src="https://github.com/user-attachments/assets/57334f01-6460-40b3-85c3-11beea48c8fd" />
+<br/>
+
+<img width="235" alt="image" src="https://github.com/user-attachments/assets/7c79bb33-a8d8-48d4-acef-fa322c86c950" />
+<br/>
+
+
+
 
 
