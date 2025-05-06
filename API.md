@@ -151,17 +151,12 @@ LA APLICACIÓN DEBE CORRER Y FUNCIONAR DE MANERA CORRECTA ESTRUCTURADA DE LA SIG
 ````c#
 public class EstudiantesControllerAPI_test : ControllerBase
 ````
+<img width="491" alt="image" src="https://github.com/user-attachments/assets/3156e6b9-e0cb-4467-a503-b5a6b88303af" />
+<br/>
+<img width="536" alt="image" src="https://github.com/user-attachments/assets/fd1af82e-1688-4359-a851-5ce22e609d0f" />
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Código | Método en ControllerBase | Significado
--- | -- | --
-200 | Ok() | Éxito. La solicitud fue procesada correctamente.
-201 | Created() | Recurso creado exitosamente.
-204 | NoContent() | Éxito, pero sin datos que devolver.
+12. Finalmente creamos nuestra función que devolvera los estudiantes, trabajando con los controllers que hicimos en nuestro proyecto de la biblioteca de clases. 
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+<img width="1055" alt="image" src="https://github.com/user-attachments/assets/bbf3104d-db19-4777-9a80-bb57bdbbf557" />
+
 
