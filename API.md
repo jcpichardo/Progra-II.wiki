@@ -147,4 +147,21 @@ LA APLICACIÓN DEBE CORRER Y FUNCIONAR DE MANERA CORRECTA ESTRUCTURADA DE LA SIG
 
 ````
 
+12. En nuestra clase heredaremos de ControllerBase que ya nos brinda respuestas HTTP 
+````c#
+public class EstudiantesControllerAPI_test : ControllerBase
+````
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Código | Método en ControllerBase | Significado
+-- | -- | --
+200 | Ok() | Éxito. La solicitud fue procesada correctamente.
+201 | Created() | Recurso creado exitosamente.
+204 | NoContent() | Éxito, pero sin datos que devolver.
+
+</body></html><!--EndFragment-->
+</body>
+</html>
 
