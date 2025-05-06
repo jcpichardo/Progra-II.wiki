@@ -248,4 +248,15 @@ ENTRYPOINT ["sh", "-c", "dotnet $(find . -name \"*API.dll\" | head -1)"]
 
 <img width="1033" alt="image" src="https://github.com/user-attachments/assets/5a028d07-2b9a-47e4-a29b-de438364d088" />
 
+11. Seleccionamos el plan gratuito 
+
+<img width="992" alt="image" src="https://github.com/user-attachments/assets/2c0beb4f-7c37-49e1-80d9-68a73d333667" />
+
+12. Creamos una variable de entorno para la cadena de conexión
+
+````
+ConnectionStrings__DefaultConnection
+````
+<img width="1021" alt="image" src="https://github.com/user-attachments/assets/a13f97f4-617f-4b76-a0b9-937091e90aeb" />
+
 
