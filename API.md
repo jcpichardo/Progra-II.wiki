@@ -125,6 +125,12 @@ LA APLICACIÓN DEBE CORRER Y FUNCIONAR DE MANERA CORRECTA ESTRUCTURADA DE LA SIG
 
 <img width="705" alt="image" src="https://github.com/user-attachments/assets/cd4b4336-3d05-464b-b068-70bac5e4098e" />
 
+8. El proyecto debe de quedar de la siguiente manera 
+<img width="241" alt="image" src="https://github.com/user-attachments/assets/32a74051-0bc1-443e-971c-fc9af4b18ea9" />
+
+9. Agregamos los namespace que ocuparemos en el API WEB, asi como atributos que definiran el comportamiento de nuestra WEB API 
+
+<img width="367" alt="image" src="https://github.com/user-attachments/assets/df8d80ec-b377-4680-9140-aed7ed5cc835" />
 
 
 
