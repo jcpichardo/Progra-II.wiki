@@ -106,4 +106,25 @@ LA APLICACIÓN DEBE CORRER Y FUNCIONAR DE MANERA CORRECTA ESTRUCTURADA DE LA SIG
 
 <img width="530" alt="image" src="https://github.com/user-attachments/assets/93ced93a-0ea2-47fa-852c-d5e2ae68fb13" />
 
+4. Agregamos la clase del controlador API que contendra las funciones que vamos a exponer en la WEB 
+
+<img width="1198" alt="image" src="https://github.com/user-attachments/assets/1779c73e-0a1e-4db4-89e0-1a57fe6671ae" />
+
+5. Nuestro nuevo controlador nos quedo de la siguiente manera. 
+
+<img width="425" alt="image" src="https://github.com/user-attachments/assets/88c1da4a-6b92-46aa-8ce8-006d5916bdd9" />
+
+6. Al igual que en nuestro proyecto de Windows Form, en este proyecto WEB tambien agregaremos una referencia al proyecto, y será nuestra biblioteca de clases. 
+
+<img width="388" alt="image" src="https://github.com/user-attachments/assets/993afc7f-2ef1-481a-97cf-85c6af6b55da" />
+<br />
+
+<img width="598" alt="image" src="https://github.com/user-attachments/assets/c805b091-24bf-4d78-99e0-692d9756d457" />
+
+7. Buscamos la biblioteca de clases (DLL) del proyecto 
+
+<img width="705" alt="image" src="https://github.com/user-attachments/assets/cd4b4336-3d05-464b-b068-70bac5e4098e" />
+
+
+
 
