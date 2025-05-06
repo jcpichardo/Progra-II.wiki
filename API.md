@@ -234,8 +234,18 @@ RUN find . -name "*.dll" | grep -i api
 ENTRYPOINT ["sh", "-c", "dotnet $(find . -name \"*API.dll\" | head -1)"]
 ````
 
+7. Subir el proyecto del Web Api a Git con la misma cuenta que tenemos el registro en render
 
-1. Subir el proyecto del Web Api a Git con la misma cuenta que tenemos el registro en render
+8. Abrimos nuestra cuenta en Render y creamos un nuevo proyecto de tipo WS
 
+<img width="179" alt="image" src="https://github.com/user-attachments/assets/e67b95ac-3585-43d6-9319-bb47129b7333" />
+
+9. Seleccionamos nuestro proyecto WEB API Net Core que subimos en Git
+
+<img width="1009" alt="image" src="https://github.com/user-attachments/assets/b004a29b-cd67-4f87-a57e-122254e8ff6a" />
+
+10. Configuramos de la siguiente manera 
+
+<img width="1033" alt="image" src="https://github.com/user-attachments/assets/5a028d07-2b9a-47e4-a29b-de438364d088" />
 
 
