@@ -132,5 +132,19 @@ LA APLICACIÓN DEBE CORRER Y FUNCIONAR DE MANERA CORRECTA ESTRUCTURADA DE LA SIG
 
 <img width="367" alt="image" src="https://github.com/user-attachments/assets/df8d80ec-b377-4680-9140-aed7ed5cc835" />
 
+10. Declaramos dos objetos
+
+<img width="790" alt="image" src="https://github.com/user-attachments/assets/e9045c1b-61da-4c8d-97f9-bc882bc793a0" />
+
+11. Declaramos el constructor 
+
+````c#
+        public EstudiantesControllerAPI_test(EstudiantesController estudiantesController, ILogger<EstudiantesControllerAPI_test> logger)
+        {
+            _estudiantesController = estudiantesController;
+            _logger = logger;
+        }
+
+````
 
 
