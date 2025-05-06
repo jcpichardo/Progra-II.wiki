@@ -159,4 +159,44 @@ public class EstudiantesControllerAPI_test : ControllerBase
 
 <img width="1055" alt="image" src="https://github.com/user-attachments/assets/bbf3104d-db19-4777-9a80-bb57bdbbf557" />
 
+# Publicar el API en Render
+
+1. Agregar dos archivos necesarios para publicar en Render. 
+
+2. **.dockerignore**
+
+3. Agregamos un nuevo elemento al proyecto, seleccionamos archivo de texto y lo nombramos tal cual esta en el paso 2. 
+````
+# Archivos y carpetas generales a ignorar
+**/.classpath
+**/.dockerignore
+**/.env
+**/.git
+**/.gitignore
+**/.project
+**/.settings
+**/.toolstarget
+**/.vs
+**/.vscode
+**/*.*proj.user
+**/*.dbmdl
+**/*.jfm
+**/bin
+**/obj
+**/charts
+**/docker-compose*
+**/compose*
+**/Dockerfile*
+**/node_modules
+**/npm-debug.log
+**/secrets.dev.yaml
+**/values.dev.yaml
+README.md
+
+````
+
+
+1. Subir el proyecto del Web Api a Git con la misma cuenta que tenemos el registro en render
+
+
 
