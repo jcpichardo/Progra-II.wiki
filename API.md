@@ -259,4 +259,8 @@ ConnectionStrings__DefaultConnection
 ````
 <img width="1021" alt="image" src="https://github.com/user-attachments/assets/a13f97f4-617f-4b76-a0b9-937091e90aeb" />
 
+13. Hacemos el Deploy de nuestro WS 
+
+<img width="187" alt="image" src="https://github.com/user-attachments/assets/0afc5ae8-f2b3-46a0-b6d8-56f565525bd5" />
+
 
