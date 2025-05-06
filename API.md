@@ -74,6 +74,14 @@ Para resolver este problema, realizaremos lo siguiente
 <img width="235" alt="image" src="https://github.com/user-attachments/assets/7c79bb33-a8d8-48d4-acef-fa322c86c950" />
 <br/>
 
+2. Renombrar los Using 
+
+<img width="263" alt="image" src="https://github.com/user-attachments/assets/807859f1-914c-46c4-aabf-34c071af5944" />
+
+3. Las clases que son Internal tendran que cambiar a Public
+
+<img width="414" alt="image" src="https://github.com/user-attachments/assets/e4ce2ba9-9564-4516-9006-45251efdc5cb" />
+
 
 
 
