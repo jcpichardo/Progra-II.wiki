@@ -120,14 +120,12 @@ LA APLICACIÓN DEBE CORRER Y FUNCIONAR DE MANERA CORRECTA ESTRUCTURADA DE LA SIG
 <img width="388" alt="image" src="https://github.com/user-attachments/assets/993afc7f-2ef1-481a-97cf-85c6af6b55da" />
 <br />
 
-<img width="598" alt="image" src="https://github.com/user-attachments/assets/c805b091-24bf-4d78-99e0-692d9756d457" />
+7. Buscamos la biblioteca de clases
 
-7. Buscamos la biblioteca de clases (DLL) del proyecto 
-
-<img width="705" alt="image" src="https://github.com/user-attachments/assets/cd4b4336-3d05-464b-b068-70bac5e4098e" />
+<img width="637" alt="image" src="https://github.com/user-attachments/assets/f6669881-4dec-4743-b2cd-76b45c46a276" />
 
 8. El proyecto debe de quedar de la siguiente manera 
-<img width="241" alt="image" src="https://github.com/user-attachments/assets/32a74051-0bc1-443e-971c-fc9af4b18ea9" />
+<img width="170" alt="image" src="https://github.com/user-attachments/assets/b7831fcd-ba0d-49b5-a790-6c028ca506c3" />
 
 9. Agregamos los namespace que ocuparemos en el API WEB, asi como atributos que definiran el comportamiento de nuestra WEB API 
 
@@ -165,6 +163,9 @@ public class EstudiantesControllerAPI_test : ControllerBase
 1. Agregar dos archivos necesarios para publicar en Render. 
 
 2. **.dockerignore**
+
+<img width="706" alt="image" src="https://github.com/user-attachments/assets/6e6fa701-e241-462c-8a85-3565985a8014" />
+
 
 3. Agregamos un nuevo elemento al proyecto, seleccionamos archivo de texto y lo nombramos tal cual esta en el paso 2. 
 ````
