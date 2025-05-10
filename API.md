@@ -195,6 +195,15 @@ public class EstudiantesControllerAPI_test : ControllerBase
 **/values.dev.yaml
 README.md
 
+# Ignorar específicamente el proyecto Windows Forms
+ControlEscolar/
+ControlEscolar.Tests/
+# Cualquier otro proyecto específico de Windows que no sea necesario para la API
+
+# Ignorar archivos de desarrollo
+**/*.user
+**/*.suo
+
 ````
 4. **Dockerfile**
 
@@ -215,7 +224,7 @@ COPY . ./
 RUN ls -la
 
 # Intentar construir solo el proyecto API
-RUN find . -name "ControlEstudiantesAPI.csproj" -exec dotnet publish {} -c Release -o /app/out \;
+RUN find . -name "API_Estudiantes_Test.csproj" -exec dotnet publish {} -c Release -o /app/out \;
 
 # Si lo anterior falla, intentar buscar la API por nombre
 RUN if [ ! -d /app/out ]; then \
