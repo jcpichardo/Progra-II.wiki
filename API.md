@@ -362,6 +362,51 @@ Comentamos la inicialización
       set { _connectionString = value; }
   }
 ````
+Comentamos el constructor ya que no nos funciona del todo
+````c#
+        ///// <summary>
+        ///// Constructor privado para implementar el patrón Singleton.
+        ///// </summary>
+        //private PostgreSQLDataAccess()
+        //{
+        //    try
+        //    {
+        //        _connection = new NpgsqlConnection(_ConnectionString);
+        //        _logger.Info("Instancia de acceso a datos creada correctamente");
+        //    }
+        //    catch (Exception ex)
+        //    {
+        //        _logger.Fatal(ex, "Error al inicializar el acceso a la base de datos");
+        //        throw;
+        //    }
+        //}
+````
 
+Nuevo constructor 
+
+````c#
+        private PostgreSQLDataAccess()
+        {
+            try
+            {
+                if (string.IsNullOrEmpty(ConnectionString))
+                {
+                    throw new InvalidOperationException("La cadena de conexión no está configurada. Asegúrate de establecer PostgreSQLDataAccess.ConnectionString antes de usar la clase.");
+                }
+
+                _connection = new NpgsqlConnection(ConnectionString);
+                _logger.Info("Instancia de acceso a datos creada correctamente");
+            }
+            catch (Exception ex)
+            {
+                _logger.Fatal(ex, "Error al inicializar el acceso a la base de datos");
+                throw;
+            }
+        }
+````
+
+3. Generamos versión
+4. Subimos versión a GIT
+5. Publicamos en Render
 
 
