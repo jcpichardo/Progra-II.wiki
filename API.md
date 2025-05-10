@@ -326,11 +326,42 @@ PostgreSQLDataAccess.ConnectionString = builder.Configuration.GetConnectionStrin
 builder.Services.AddScoped<EstudiantesController>();
 ````
 
+2. Tenemos que hacer algunas modificaciones en el PostgreSQLDataAccess para que no solo inicie con nuestra cadena de conexión del proyecto Windows Forms, si no que tambien pueda iniciar con la que tenemos en el API 
 
+Comentamos la inicialización 
+````c#
+ // Cadena de conexión desde App.Config
+ //private static readonly string _ConnectionString = ConfigurationManager.ConnectionStrings["ConexionBD"].ConnectionString;
+````
 
+````c#
+ // Campo estático para almacenar la cadena de conexión
+ private static string _connectionString;
+````
 
-
-
+````c#
+  // Propiedad para establecer la cadena de conexión desde el API
+  public static string ConnectionString
+  {
+      get
+      {
+          if (string.IsNullOrEmpty(_connectionString))
+          {
+              try
+              {
+                  // Intenta obtener desde ConfigurationManager (Windows Forms)
+                  _connectionString = ConfigurationManager.ConnectionStrings["ConexionBD"]?.ConnectionString;
+              }
+              catch (Exception ex)
+              {
+                  _logger.Warn(ex, "No se pudo obtener la cadena de conexión desde ConfigurationManager");
+              }
+          }
+          return _connectionString;
+      }
+      set { _connectionString = value; }
+  }
+````
 
 
 
