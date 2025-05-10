@@ -278,4 +278,22 @@ ConnectionStrings__DefaultConnection=Host=XXXX;Port=5432;Database=XXXX;Username=
 
 <img width="187" alt="image" src="https://github.com/user-attachments/assets/0afc5ae8-f2b3-46a0-b6d8-56f565525bd5" />
 
+# Probando en POSTMAN 
+
+1. Generamos una colección en blanco 
+
+<img width="302" alt="image" src="https://github.com/user-attachments/assets/b6868761-b094-4a2d-b36c-5d7ea08750ea" />
+
+2. Colocan un nombre 
+
+<img width="368" alt="image" src="https://github.com/user-attachments/assets/1ccac961-f2d5-4b1e-9a03-5b7b99ea60aa" />
+
+3. Añadimos un request 
+
+<img width="221" alt="image" src="https://github.com/user-attachments/assets/b4ff9c56-c955-426e-b4c3-ca91a1d01120" />
+
+4. Colocamos un nombre
+
+<img width="544" alt="image" src="https://github.com/user-attachments/assets/780c80d5-fc07-4789-af40-adec45441784" />
+
 
