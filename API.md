@@ -409,4 +409,5 @@ Nuevo constructor
 4. Subimos versión a GIT
 5. Publicamos en Render
 
+6. Probamos de nuevo en POSTMAN
 
