@@ -90,9 +90,10 @@ LA APLICACIÓN DEBE CORRER Y FUNCIONAR DE MANERA CORRECTA ESTRUCTURADA DE LA SIG
 
 # Creando el WEB API de nuestro proyecto.
 
-1. Abrimos VS y creamos un nuevo proyecto 
+1. Creamos un nuevo proyecto dentro de nuestra solución 
 
-<img width="292" alt="image" src="https://github.com/user-attachments/assets/4c0eae0b-3d45-4fd9-8b1c-4c81512385f9" />
+<img width="668" alt="image" src="https://github.com/user-attachments/assets/4b398b7d-c788-4c74-941b-4012cf9762d4" />
+
 
 2. Creamos un proyecto de Web API
 
@@ -100,7 +101,7 @@ LA APLICACIÓN DEBE CORRER Y FUNCIONAR DE MANERA CORRECTA ESTRUCTURADA DE LA SIG
 
 3. Colocamos un nombre 
 
-<img width="569" alt="image" src="https://github.com/user-attachments/assets/06225498-bf4f-417d-8349-47d222cb722e" />
+<img width="615" alt="image" src="https://github.com/user-attachments/assets/403d1240-6c48-4a7e-bd61-26cb7de58359" />
 
 <br/>
 
