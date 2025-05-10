@@ -268,6 +268,10 @@ ENTRYPOINT ["sh", "-c", "dotnet $(find . -name \"*API.dll\" | head -1)"]
 ````
 ConnectionStrings__DefaultConnection
 ````
+````
+ConnectionStrings__DefaultConnection=Host=XXXX;Port=5432;Database=XXXX;Username=XXXX;Password=XXXX;SSL Mode=Require;Trust Server Certificate=true;
+````
+
 <img width="1021" alt="image" src="https://github.com/user-attachments/assets/a13f97f4-617f-4b76-a0b9-937091e90aeb" />
 
 13. Hacemos el Deploy de nuestro WS 
