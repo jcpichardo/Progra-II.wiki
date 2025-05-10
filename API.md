@@ -296,4 +296,12 @@ ConnectionStrings__DefaultConnection=Host=XXXX;Port=5432;Database=XXXX;Username=
 
 <img width="544" alt="image" src="https://github.com/user-attachments/assets/780c80d5-fc07-4789-af40-adec45441784" />
 
+5. Generamos el URL de la petición 
+
+<img width="536" alt="image" src="https://github.com/user-attachments/assets/be902c38-f340-4c01-bb36-8eb3a776cc89" />
+````
+https://controlescolar-api-test.onrender.com/api/estudiantescontrollerapi_test/list_estudiantes?soloActivos=true&tipoFecha=2&fechaInicio=2025-01-01&fechaFin=2025-05-09
+````
+
+
 
