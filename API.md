@@ -307,7 +307,7 @@ Hacemos la petición, obtendremos un error 500
 
 Para observar los errores vayamos a los LOGS de render para identificar el error
 
-# Creando la inyección de dependencias
+# Creando la inyección de dependencias y modificando el constructor de la clase PostgreSQLDataAcces
 
 1. En el Program del API indicaremos nuestra dependencias del proyecto. 
 
