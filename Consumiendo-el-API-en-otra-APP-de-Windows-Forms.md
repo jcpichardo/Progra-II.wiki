@@ -130,4 +130,136 @@ namespace ConsumiendoAPI_Test
 
 En esta ventana consumimos nuestra clase APIService para poblar la lista de estudiantes
 
+# ACTUALIZANDO EL NOMBRE DE UN ESTUDIANTE 
+
+1. En el Controller de Estudiante creamos una funcion especial para solo actualizar el nombre
+
+````c#
+        public (bool exito, string mensaje) ActualizarNombreEstudiante(int idestudiante, string nuevo_nombre)
+        {
+            try
+            {
+ 
+
+                // Verificar si el estudiante existe
+                Estudiante? estudianteExistente = _estudiantesData.ObtenerEstudiantePorId(idestudiante);
+                if (estudianteExistente == null)
+                {
+                    return (false, $"No se encontró el estudiante con ID {idestudiante}");
+                }
+
+                estudianteExistente.DatosPersonales.NombreCompleto = nuevo_nombre;
+
+
+                bool resultado = _estudiantesData.ActualizarEstudiante(estudianteExistente);
+
+                if (!resultado)
+                {
+                    _logger.Error($"Error al actualizar el estudiante con ID {idestudiante}");
+                    return (false, "Error al actualizar el estudiante en la base de datos");
+                }
+
+                _logger.Info($"Estudiante con ID {idestudiante} actualizado exitosamente");
+                return (true, "Estudiante actualizado exitosamente");
+            }
+            catch (Exception ex)
+            {
+                _logger.Error(ex, $"Error inesperado al actualizar estudiante con ID {idestudiante}");
+                return (false, $"Error inesperado: {ex.Message}");
+            }
+        }
+````
+2. En nuestro proyecto WEB API creamos el IActionResult que vamos a exponer 
+
+````c#
+
+        /// <summary>
+        /// Actualiza los datos de un estudiante existente.
+        /// </summary>
+        /// <param name="idestudiante">Identificador del estudiante</param>
+        /// <returns>Resultado de la operación</returns>
+        [HttpPut("actualizar_nombreestudiante")]
+        public IActionResult ActualizarEstudiante([FromQuery]int idestudiante, [FromQuery] string nuevo_nombre)
+        {
+            try
+            {
+                var resultado = _estudiantesController.ActualizarNombreEstudiante(idestudiante, nuevo_nombre);
+
+                if (resultado.exito)
+                    return Ok(new { mensaje = resultado.mensaje });
+                else
+                    return BadRequest(new { mensaje = resultado.mensaje });
+            }
+            catch (Exception ex)
+            {
+                _logger.LogError(ex, "Error al actualizar estudiante");
+                return StatusCode(500, "Error interno del servidor: " + ex.Message);
+            }
+        }
+````
+3. Revisen bien que ahora es   [HttpPut("actualizar_nombreestudiante")] 
+4. En la anterior funcion fue GET por que obtenemos datos, pero si queremos insertar o acutualizar la funcion es PUT
+5. Compilar, hacer un commit en GIT y hacen Deploy del API en Render 
+6. Creen una nueva ventana del proyecto en Windows Forms que tenemos por separado y llamen a la nueva fuincion del API. 
+
+NOTA yo use el ID para mostrarles el ejemplo rapido, ustedes pueden usar el numero de matricula.
+
+7. Codigo de consumo en APISerivice
+````c#
+    public async Task<(bool exito, string mensaje)> ActualizarEstudianteAsync(int idestudiante, string nuevo_nombre)
+    {
+        try
+        {
+            // Asegurarse de codificar el nombre correctamente en la URL
+            string nuevoNombreEncoded = Uri.EscapeDataString(nuevo_nombre);
+
+            // Construir la URL con ambos parámetros en query string
+            string endpoint = $"estudiantescontrollerapi_test/actualizar_nombreestudiante?idestudiante={idestudiante}&nuevo_nombre={nuevoNombreEncoded}";
+
+            // Enviar PUT sin contenido en el body
+            var request = new HttpRequestMessage(HttpMethod.Put, _baseUrl + endpoint);
+
+            HttpResponseMessage response = await _httpClient.SendAsync(request);
+
+            string responseContent = await response.Content.ReadAsStringAsync();
+
+            if (response.IsSuccessStatusCode)
+            {
+                var resultado = JsonConvert.DeserializeObject<dynamic>(responseContent);
+                return (true, resultado?.mensaje?.ToString() ?? "Estudiante actualizado con éxito");
+            }
+            else
+            {
+                var resultado = JsonConvert.DeserializeObject<dynamic>(responseContent);
+                string mensajeError = resultado?.mensaje?.ToString() ?? "Error al actualizar estudiante";
+                return (false, mensajeError);
+            }
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine($"Error en API al actualizar estudiante: {ex.Message}");
+            return (false, $"Error inesperado: {ex.Message}");
+        }
+    }
+````
+8. Consumo en Windows Forms
+````c#
+        public async void LlamarActualizarEstudiante()
+        {
+            int id = int.Parse(txtID.Text); // Suponiendo que tienes un TextBox llamado txtIdEstudiante
+            string nuevoNombre = txtNuevoNombre.Text; // Suponiendo que tienes un TextBox llamado txtNuevoNombre
+
+            var resultado = await _apiService.ActualizarEstudianteAsync(id, nuevoNombre); // Servicio donde tienes el método async
+
+            if (resultado.exito)
+            {
+                MessageBox.Show(resultado.mensaje, "Éxito", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            }
+            else
+            {
+                MessageBox.Show(resultado.mensaje, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+
+````
 
